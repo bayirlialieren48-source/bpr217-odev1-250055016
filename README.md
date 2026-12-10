@@ -9,6 +9,6 @@ Dönem: 2026-2027 Güz
 Öğrenci No: 250055016
 Program: Akıllı Altyapılar Teknikerliği
 GitHub Kullanıcı Adı: bayirlialieren48-kaynak
-GitHub Repo Linki: https://github.com/bayirlialieren48-kaynak/bpr217-odev1-250055016
+GitHub Repo Linki: https://github.com/bayirlialieren48-source/bpr217-odev1-250055016
 
 Projeyi IDE'de açıp src/Main.java dosyasını çalıştırın.
